@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta http-equiv="Content-Security-Policy"
+            content="default-src 'self'; script-src 'none'; style-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'none'">
+        <title>Accueil | JerseyVault</title>
+        <link rel="icon" href="images/maillot.svg" type="image/svg+xml">
+        <link rel="stylesheet" href="bootstrap/bootstrap.min.css">
+        <link rel="stylesheet" href="css/style.css">
+        <link rel="stylesheet" href="css/accueil.css">
+    </head>
+    <body>
+        <header>
+            <nav class="navbar navbar-expand-md navbar-dark">
+                <div class="container">
+                    <a class="navbar-brand" href="index.html">
+                        <img src="images/maillot.svg" alt="" width="36" height="36">
+                        JerseyVault
+                    </a>
+                    <div class="navbar-collapse" id="menu">
+                        <ul class="navbar-nav ms-auto flex-row flex-wrap gap-2">
+                            <li class="nav-item">
+                                <a class="nav-link active" aria-current="page" href="index.html">Accueil</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="catalogue.html">Catalogue</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="panier.html">Panier</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="qui-sommes-nous.html">Qui sommes-nous ?</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+        </header>
+        <main class="container py-4">
+            <section class="banniere p-4 mb-4 rounded">
+                <div class="row align-items-center">
+                    <div class="col-md-8">
+                        <h1>Portez la légende</h1>
+                        <p>Découvrez nos maillots de basketball rétro, collector et signés.</p>
+                        <a href="catalogue.html" class="btn btn-or">Découvrir le catalogue</a>
+                    </div>
+                    <div class="col-md-4 text-center">
+                        <img
+                            src="images/maillot-lakers-24.webp"
+                            alt="Maillot Lakers numéro 24"
+                            class="img-fluid hero-image">
+                    </div>
+                </div>
+            </section>
+            <section>
+                <h2 class="h3 mb-3">Notre sélection</h2>
+                <div class="row row-cols-1 row-cols-md-3 g-3">
+                    <div class="col">
+                        <article class="card h-100">
+                            <img
+                                class="card-img-top selection"
+                                src="images/maillot-lakers-24.webp"
+                                alt="Lakers n°24 — Édition Or">
+                            <div class="card-body">
+                                <h3 class="h5">Lakers n°24 — Édition Or</h3>
+                                <p>190 €</p>
+                                <a class="btn btn-outline-dark" href="catalogue.html">Voir le catalogue</a>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col">
+                        <article class="card h-100">
+                            <img
+                                class="card-img-top selection"
+                                src="images/maillot-bulls-23.png"
+                                alt="Bulls n°23 — Rétro 1997-98">
+                            <div class="card-body">
+                                <h3 class="h5">Bulls n°23 — Rétro 1997-98</h3>
+                                <p>135 €</p>
+                                <a class="btn btn-outline-dark" href="catalogue.html">Voir le catalogue</a>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col">
+                        <article class="card h-100">
+                            <img
+                                class="card-img-top selection"
+                                src="images/maillot-spurs-1.webp"
+                                alt="Spurs n°1 — Wembanyama">
+                            <div class="card-body">
+                                <h3 class="h5">Spurs n°1 — Wembanyama</h3>
+                                <p>96 €</p>
+                                <a class="btn btn-outline-dark" href="catalogue.html">Voir le catalogue</a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </section>
+            <section class="mt-4 p-3 bg-white rounded">
+                <h2 class="h4">Pourquoi JerseyVault ?</h2>
+                <div class="row">
+                    <div class="col-md-4">
+                        <h3 class="h6">Passion du basket</h3>
+                        <p>Des maillots de joueurs emblématiques.</p>
+                    </div>
+                    <div class="col-md-4">
+                        <h3 class="h6">Choix varié</h3>
+                        <p>Des modèles rétro et collector.</p>
+                    </div>
+                    <div class="col-md-4">
+                        <h3 class="h6">Conseils</h3>
+                        <p>Une FAQ pour vous guider.</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+        <footer class="text-center py-3">
+            <p class="mb-1">© 2026 JerseyVault — Projet BTS SIO SLAM 1re année</p>
+            <small>Boutique fictive : aucune vente réelle.</small>
+        </footer>
+    </body>
+</html>
