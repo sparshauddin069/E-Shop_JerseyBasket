@@ -1,0 +1,11 @@
+.ligne-panier {
+    background: white;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 6px;
+}
+
+.photo-panier {
+    max-height: 150px;
+    object-fit: contain;
+}
