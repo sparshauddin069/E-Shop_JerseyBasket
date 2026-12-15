@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta http-equiv="Content-Security-Policy"
+            content="default-src 'self'; script-src 'none'; style-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'none'">
+        <title>Qui sommes-nous ? | JerseyVault</title>
+        <link rel="icon" href="images/maillot.svg" type="image/svg+xml">
+        <link rel="stylesheet" href="bootstrap/bootstrap.min.css">
+        <link rel="stylesheet" href="css/style.css">
+        <link rel="stylesheet" href="css/contatct.css">
+        
+    </head>
+    <body>
+        <header>
+            <nav class="navbar navbar-expand-md navbar-dark">
+                <div class="container">
+                    <a class="navbar-brand" href="index.html">
+                        <img src="images/maillot.svg" alt="" width="36" height="36">
+                        JerseyVault
+                    </a>
+                    <div class="navbar-collapse" id="menu">
+                        <ul class="navbar-nav ms-auto flex-row flex-wrap gap-2">
+                            <li class="nav-item">
+                                <a class="nav-link" href="index.html">Accueil</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="catalogue.html">Catalogue</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="panier.html">Panier</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link active" aria-current="page" href="qui-sommes-nous.html">Qui sommes-nous ?</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+        </header>
+        <main class="container py-4">
+            <h1>Qui sommes-nous ?</h1>
+            <section class="bloc">
+                <h2 class="h4">Notre histoire</h2>
+                <p>JerseyVault est une boutique fictive imaginée dans le cadre de notre projet de BTS SIO SLAM. Nous partageons notre passion du basketball à travers cinq maillots collector.</p>
+            </section>
+            <section class="bloc">
+                <h2 class="h4">FAQ</h2>
+                <details>
+                    <summary>Peut-on réellement commander ?</summary>
+                    <p>Non, le panier est un exemple statique.</p>
+                </details>
+                <details>
+                    <summary>Comment choisir une taille ?</summary>
+                    <p>Les tailles proposées sont S, M, L ou XL pour les modèles proposés à porter. Les pièces de collection ont un format spécifique.</p>
+                </details>
+                <details>
+                    <summary>Les produits sont-ils réellement authentifiés ?</summary>
+                    <p>Non, les descriptions sont utilisées dans un projet pédagogique.</p>
+                </details>
+            </section>
+            <section class="bloc" id="contact">
+                <h2 class="h4">Contactez-nous</h2>
+                <p>Maquette de formulaire : aucune information ne peut être envoyée.</p>
+                <form id="formulaire">
+                    <div class="mb-3">
+                        <label for="nom" class="form-label">Nom</label>
+                        <input id="nom" class="form-control" disabled required minlength="2" maxlength="80">
+                    </div>
+                    <div class="mb-3">
+                        <label for="email" class="form-label">Email</label>
+                        <input id="email" type="email" class="form-control" disabled required maxlength="254">
+                    </div>
+                    <div class="mb-3">
+                        <label for="message" class="form-label">Message</label>
+                        <textarea
+                            id="message"
+                            class="form-control"
+                            rows="4" disabled required
+                            minlength="10"
+                            maxlength="1000">
+                        </textarea>
+                    </div>
+                    <button id="envoyer" type="submit" class="btn btn-or" disabled>Envoi indisponible</button>
+                </form>
+            </section>
+            <section class="bloc">
+                <h2 class="h4">Confidentialité</h2>
+                <p>Le formulaire est désactivé. Le site ne sauvegarde aucune donnée de panier et ne collecte aucune information personnelle via ce formulaire.</p>
+            </section>
+        </main>
+        <footer class="text-center py-3">
+            <p class="mb-1">© 2026 JerseyVault — Projet BTS SIO SLAM 1re année</p>
+            <small>Boutique fictive : aucune vente réelle.</small>
+        </footer>
+    </body>
+</html>
