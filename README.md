@@ -1,4 +1,4 @@
-﻿# E-Shop_JerseyBasket
+# E-Shop_JerseyBasket
 # JerseyVault
 
 Projet pédagogique BTS SIO SLAM : site de vente fictif
