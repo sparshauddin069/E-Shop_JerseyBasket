@@ -1,98 +1,295 @@
 <!DOCTYPE html>
 <html lang="fr">
+
     <head>
+
         <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1">
+
+        <meta name="viewport"
+              content="width=device-width, initial-scale=1">
+
+        <!-- POLITIQUE DE SECURITE -->
+
         <meta http-equiv="Content-Security-Policy"
-            content="default-src 'self'; script-src 'none'; style-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'none'">
+              content="default-src 'self';
+                       script-src 'self';
+                       style-src 'self';
+                       img-src 'self' data:;
+                       object-src 'none';
+                       base-uri 'self';
+                       form-action 'none'">
+
         <title>Qui sommes-nous ? | JerseyVault</title>
-        <link rel="icon" href="images/maillot.svg" type="image/svg+xml">
-        <link rel="stylesheet" href="bootstrap/bootstrap.min.css">
-        <link rel="stylesheet" href="css/style.css">
-        <link rel="stylesheet" href="css/contatct.css">
-        
+
+        <link rel="icon"
+              href="images/maillot.svg"
+              type="image/svg+xml">
+
+        <link rel="stylesheet"
+              href="bootstrap/bootstrap.min.css">
+
+        <link rel="stylesheet"
+              href="css/style.css">
+
+        <link rel="stylesheet"
+              href="css/contatct.css">
+
     </head>
+
     <body>
+
+        <!-- EN-TETE -->
+
         <header>
+
             <nav class="navbar navbar-expand-md navbar-dark">
+
                 <div class="container">
+
                     <a class="navbar-brand" href="index.html">
-                        <img src="images/maillot.svg" alt="" width="36" height="36">
+
+                        <img src="images/maillot.svg"
+                             alt=""
+                             width="36"
+                             height="36">
+
                         JerseyVault
+
                     </a>
+
                     <div class="navbar-collapse" id="menu">
+
                         <ul class="navbar-nav ms-auto flex-row flex-wrap gap-2">
+
                             <li class="nav-item">
-                                <a class="nav-link" href="index.html">Accueil</a>
+
+                                <a class="nav-link" href="index.html">
+                                    Accueil
+                                </a>
+
                             </li>
+
                             <li class="nav-item">
-                                <a class="nav-link" href="catalogue.html">Catalogue</a>
+
+                                <a class="nav-link" href="catalogue.html">
+                                    Catalogue
+                                </a>
+
                             </li>
+
                             <li class="nav-item">
-                                <a class="nav-link" href="panier.html">Panier</a>
+
+                                <a class="nav-link" href="panier.html">
+                                    Panier
+                                </a>
+
                             </li>
+
                             <li class="nav-item">
-                                <a class="nav-link active" aria-current="page" href="qui-sommes-nous.html">Qui sommes-nous ?</a>
+
+                                <a class="nav-link active"
+                                   aria-current="page"
+                                   href="qui-sommes-nous.html">
+
+                                    Qui sommes-nous ?
+
+                                </a>
+
                             </li>
+
                         </ul>
+
                     </div>
+
                 </div>
+
             </nav>
+
         </header>
+
+        <!-- CONTENU PRINCIPAL -->
+
         <main class="container py-4">
+
             <h1>Qui sommes-nous ?</h1>
+
+            <!-- NOTRE HISTOIRE -->
+
             <section class="bloc">
+
                 <h2 class="h4">Notre histoire</h2>
-                <p>JerseyVault est une boutique fictive imaginée dans le cadre de notre projet de BTS SIO SLAM. Nous partageons notre passion du basketball à travers cinq maillots collector.</p>
+
+                <p>
+                    JerseyVault est une boutique fictive imaginée
+                    dans le cadre de notre projet de BTS SIO SLAM.
+                    Nous partageons notre passion du basketball
+                    à travers cinq maillots collector.
+                </p>
+
             </section>
+
+            <!-- QUESTIONS FREQUENTES -->
+
             <section class="bloc">
+
                 <h2 class="h4">FAQ</h2>
+
                 <details>
-                    <summary>Peut-on réellement commander ?</summary>
-                    <p>Non, le panier est un exemple statique.</p>
+
+                    <summary>
+                        Peut-on réellement commander ?
+                    </summary>
+
+                    <p>
+                        Non, le panier est un exemple statique.
+                    </p>
+
                 </details>
+
                 <details>
-                    <summary>Comment choisir une taille ?</summary>
-                    <p>Les tailles proposées sont S, M, L ou XL pour les modèles proposés à porter. Les pièces de collection ont un format spécifique.</p>
+
+                    <summary>
+                        Comment choisir une taille ?
+                    </summary>
+
+                    <p>
+                        Les tailles proposées sont S, M, L ou XL
+                        pour les modèles proposés à porter.
+                        Les pièces de collection ont un format
+                        spécifique.
+                    </p>
+
                 </details>
+
                 <details>
-                    <summary>Les produits sont-ils réellement authentifiés ?</summary>
-                    <p>Non, les descriptions sont utilisées dans un projet pédagogique.</p>
+
+                    <summary>
+                        Les produits sont-ils réellement authentifiés ?
+                    </summary>
+
+                    <p>
+                        Non, les descriptions sont utilisées
+                        dans un projet pédagogique.
+                    </p>
+
                 </details>
+
             </section>
+
+            <!-- FORMULAIRE DE CONTACT -->
+
             <section class="bloc" id="contact">
+
                 <h2 class="h4">Contactez-nous</h2>
-                <p>Maquette de formulaire : aucune information ne peut être envoyée.</p>
+
+                <p>
+                    Formulaire de démonstration.
+                    Veuillez utiliser des informations fictives.
+                    Aucune information ne sera envoyée.
+                </p>
+
                 <form id="formulaire">
+
+                    <!-- NOM -->
+
                     <div class="mb-3">
-                        <label for="nom" class="form-label">Nom</label>
-                        <input id="nom" class="form-control" disabled required minlength="2" maxlength="80">
+
+                        <label for="nom" class="form-label">
+                            Nom
+                        </label>
+
+                        <input
+                            id="nom"
+                            type="text"
+                            class="form-control"
+                            placeholder="Votre nom"
+                            minlength="2"
+                            maxlength="80"
+                            required>
+
                     </div>
+
+                    <!-- EMAIL -->
+
                     <div class="mb-3">
-                        <label for="email" class="form-label">Email</label>
-                        <input id="email" type="email" class="form-control" disabled required maxlength="254">
+
+                        <label for="email" class="form-label">
+                            Email
+                        </label>
+
+                        <input
+                            id="email"
+                            type="email"
+                            class="form-control"
+                            placeholder="exemple@example.com"
+                            maxlength="254"
+                            required>
+
                     </div>
+
+                    <!-- MESSAGE -->
+
                     <div class="mb-3">
-                        <label for="message" class="form-label">Message</label>
+
+                        <label for="message" class="form-label">
+                            Message
+                        </label>
+
                         <textarea
                             id="message"
                             class="form-control"
-                            rows="4" disabled required
+                            placeholder="Votre message"
+                            rows="4"
                             minlength="10"
-                            maxlength="1000">
-                        </textarea>
+                            maxlength="1000"
+                            required></textarea>
+
                     </div>
-                    <button id="envoyer" type="submit" class="btn btn-or" disabled>Envoi indisponible</button>
+
+                    <!-- BOUTON ENVOYER -->
+
+                    <button
+                        id="envoyer"
+                        type="submit"
+                        class="btn btn-or">
+
+                        Envoyer
+
+                    </button>
+
+                    <!-- MESSAGE DE CONFIRMATION -->
+
+                    <p id="confirmation"
+                       class="mt-3"
+                       aria-live="polite">
+                    </p>
+
                 </form>
+
             </section>
-            <section class="bloc">
-                <h2 class="h4">Confidentialité</h2>
-                <p>Le formulaire est désactivé. Le site ne sauvegarde aucune donnée de panier et ne collecte aucune information personnelle via ce formulaire.</p>
-            </section>
+
+
+
         </main>
+
+        <!-- PIED DE PAGE -->
+
         <footer class="text-center py-3">
-            <p class="mb-1">© 2026 JerseyVault — Projet BTS SIO SLAM 1re année</p>
-            <small>Boutique fictive : aucune vente réelle.</small>
+
+            <p class="mb-1">
+                © 2026 JerseyVault — Projet BTS SIO SLAM 1re année
+            </p>
+
+            <small>
+                Boutique fictive : aucune vente réelle.
+            </small>
+
         </footer>
+
+        <!-- JAVASCRIPT DE SECURITE -->
+
+        <script src="js/securite.js"></script>
+
     </body>
+
 </html>
