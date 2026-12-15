@@ -1,0 +1,10 @@
+.photo-produit {
+    height: 230px;
+    object-fit: contain;
+    padding: 15px;
+}
+
+.prix {
+    font-size: 1.2rem;
+    font-weight: bold;
+}
