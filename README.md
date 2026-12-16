@@ -49,5 +49,5 @@ de maillots de basketball, 100 % Front-End.
 
 ## Publication
 
-- Dépôt GitHub : lien à compléter.
-- Site GitHub Pages : lien à compléter.
+- Dépôt GitHub : https://github.com/sparshauddin069/E-Shop_JerseyBasket.git.
+- Site GitHub Pages : https://sparshauddin069.github.io/E-Shop_JerseyBasket/.
