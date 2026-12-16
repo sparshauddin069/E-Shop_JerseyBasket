@@ -9,3 +9,8 @@
     max-height: 150px;
     object-fit: contain;
 }
+
+.image-produit { width: 100%; height: 360px; object-fit: contain; }
+.quantite-panier { max-width: 90px; }
+#prix-produit, #total-panier { color: #7a5c00; }
+@media (max-width: 576px) { .image-produit { height: 240px; } }
