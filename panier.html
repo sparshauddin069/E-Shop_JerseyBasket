@@ -4,7 +4,7 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <meta http-equiv="Content-Security-Policy"
-            content="default-src 'self'; script-src 'none'; style-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'none'">
+            content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'none'">
         <title>Panier | JerseyVault</title>
         <link rel="icon" href="images/maillot.svg" type="image/svg+xml">
         <link rel="stylesheet" href="bootstrap/bootstrap.min.css">
@@ -40,26 +40,23 @@
         </header>
         <main class="container py-4">
             <h1>Mon panier</h1>
-            <p>Exemple de panier statique : aucun achat ni ajout réel.</p>
-            <div class="ligne-panier">
-                <div class="row align-items-center">
-                    <div class="col-sm-3">
-                        <img src="images/maillot-lakers-24.webp"
-                             alt="Maillot Lakers numéro 24"
-                             class="img-fluid photo-panier">
+            <p>Vos articles : <span id="nombre-articles">0</span></p>
+            <div class="row g-4">
+                <section class="col-lg-8">
+                    <div id="liste-panier"></div>
+                    <a class="btn btn-outline-dark" href="catalogue.html">Continuer mes achats</a>
+                </section>
+                <aside class="col-lg-4">
+                    <div class="ligne-panier">
+                        <h2 class="h4">Récapitulatif</h2>
+                        <p>Livraison fictive : offerte</p>
+                        <p class="h4">Total : <strong id="total-panier">0 €</strong></p>
+                        <button id="paiement" class="btn btn-or w-100" type="button">Simuler le paiement</button>
+                        <button id="vider-panier" class="btn btn-outline-danger w-100 mt-2" type="button">Vider le panier</button>
+                        <p id="message-panier" role="status" class="mt-3"></p>
                     </div>
-                    <div class="col-sm-9">
-                        <h2 class="h5">Lakers n°24 — Édition Or</h2>
-                        <p>Taille : M</p>
-                        <p>Quantité : 1</p>
-                        <p>Prix : 190 €</p>
-                    </div>
-                </div>
+                </aside>
             </div>
-            <p class="h4 mt-3">Total de l'exemple : 190 €</p>
-            <a class="btn btn-outline-dark" href="catalogue.html">
-                Retour au catalogue
-            </a>
         </main>
         <footer class="text-center py-3">
             <p class="mb-1">© 2026 JerseyVault — Projet BTS SIO SLAM 1re année</p>
@@ -69,3 +66,4 @@
         <script src="js/panier.js"></script>
     </body>
 </html>
+
