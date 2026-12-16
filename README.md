@@ -1,6 +1,4 @@
-﻿# E-Shop_JerseyBasket
-
-
+# E-Shop_JerseyBasket
 # JerseyVault
 
 Projet pédagogique BTS SIO SLAM : site de vente fictif
@@ -53,4 +51,3 @@ de maillots de basketball, 100 % Front-End.
 
 - Dépôt GitHub : lien à compléter.
 - Site GitHub Pages : lien à compléter.
-

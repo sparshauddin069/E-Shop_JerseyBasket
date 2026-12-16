@@ -1,0 +1,165 @@
+/* ==============================
+   JERSEYVAULT - FICHE PRODUIT
+   ============================== */
+
+/* Couleurs */
+:root {
+    --or: #d4a72c;
+    --nuit: #0e1726;
+    --clair: #eef0f4;
+    --texte: #1a2233;
+}
+
+/* Conteneur de la fiche produit */
+#fiche-produit {
+    background-color: white;
+    padding: 30px;
+    margin-top: 40px;
+    margin-bottom: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+/* Image du maillot */
+#image-produit {
+    width: 100%;
+    max-height: 450px;
+    object-fit: contain;
+    background-color: var(--clair);
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* Nom du produit */
+#nom-produit {
+    color: var(--nuit);
+    font-size: 30px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+/* Description */
+#description-produit {
+    color: var(--texte);
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+/* Prix actuel */
+#prix-produit {
+    color: #7a5c00;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+/* Ancien prix */
+#ancien-prix {
+    color: #777;
+    font-size: 18px;
+    text-decoration: line-through;
+    margin-left: 10px;
+}
+
+/* Formulaire */
+#form-produit {
+    margin-top: 25px;
+}
+
+/* Titres des champs */
+#form-produit label {
+    color: var(--nuit);
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+/* Sélection de la taille et quantité */
+#taille,
+#quantite {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+/* Champ sélectionné */
+#taille:focus,
+#quantite:focus {
+    border-color: var(--or);
+    outline: 2px solid var(--or);
+}
+
+/* Bouton Ajouter au panier */
+#form-produit button[type="submit"] {
+    width: 100%;
+    background-color: var(--or);
+    color: var(--nuit);
+    font-weight: bold;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* Survol du bouton */
+#form-produit button[type="submit"]:hover {
+    background-color: #b88d20;
+}
+
+/* Message de confirmation */
+#message-produit {
+    color: #198754;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+/* Message d'erreur */
+#erreur-produit {
+    color: #dc3545;
+    text-align: center;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+/* Responsive : tablette et téléphone */
+@media screen and (max-width: 768px) {
+
+    #fiche-produit {
+        padding: 20px;
+        margin-top: 20px;
+    }
+
+    #image-produit {
+        max-height: 350px;
+        margin-bottom: 25px;
+    }
+
+    #nom-produit {
+        font-size: 24px;
+    }
+
+    #prix-produit {
+        font-size: 25px;
+    }
+}
+
+/* Responsive : petit téléphone */
+@media screen and (max-width: 480px) {
+
+    #fiche-produit {
+        padding: 15px;
+    }
+
+    #image-produit {
+        max-height: 280px;
+    }
+
+    #nom-produit {
+        font-size: 21px;
+    }
+
+    #description-produit {
+        font-size: 14px;
+    }
+}
